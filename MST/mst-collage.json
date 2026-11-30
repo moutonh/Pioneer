@@ -49,7 +49,7 @@
         "enabled": true,
         "source": "custom",
         "key": "",
-        "symbol": "EURUSD",
+        "symbol": "USDJPY",
         "tf": "D",
         "bias": "auto"
       }
