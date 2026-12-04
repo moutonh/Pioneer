@@ -49,7 +49,7 @@
         "enabled": true,
         "source": "custom",
         "key": "",
-        "symbol": "USDJPY",
+        "symbol": "AUDUSD",
         "tf": "D",
         "bias": "auto"
       }
