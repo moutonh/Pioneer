@@ -1,0 +1,25 @@
+{
+ "symbol": "10YR",
+ "month": "2026-12",
+ "days": {},
+ "logs": {
+  "2026-12-04": {
+   "symbol": "10YR",
+   "symName": "10YR",
+   "structure": "Might go a bit up before down",
+   "watch": "",
+   "caption1": "",
+   "caption2": "",
+   "tf1": "4H",
+   "tf2": "4H",
+   "h1": "118027:vzifnu",
+   "h2": "75423:8gne65",
+   "img1": "MST/history/10YR/2026-12/10YR_2026-12-04_log_1.jpg",
+   "img2": "MST/history/10YR/2026-12/10YR_2026-12-04_log_2.jpg",
+   "stale": [],
+   "loggedAt": "2026-12-04T06:41:49.766Z",
+   "loggedTime": "08:41"
+  }
+ },
+ "updatedAt": "2026-12-04T06:41:57.861Z"
+}
