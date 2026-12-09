@@ -19,7 +19,12 @@
    "calledAt": "2026-11-17T05:15:20.079Z",
    "calledTime": "07:15",
    "call": "down",
-   "verdicts": {},
+   "verdicts": {
+    "2026-12-08": {
+     "v": "yes",
+     "at": "2026-12-09T04:54:46.560Z"
+    }
+   },
    "trigger": null
   }
  },
@@ -212,5 +217,5 @@
    "loggedTime": "10:03"
   }
  },
- "updatedAt": "2026-11-30T08:03:19.058Z"
+ "updatedAt": "2026-12-09T04:54:49.282Z"
 }
