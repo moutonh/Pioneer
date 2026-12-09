@@ -1,7 +1,28 @@
 {
  "symbol": "10YR",
  "month": "2026-12",
- "days": {},
+ "days": {
+  "2026-12-09": {
+   "symbol": "10YR",
+   "symName": "10YR",
+   "structure": "Might go a bit up before down",
+   "watch": "",
+   "caption1": "",
+   "caption2": "",
+   "tf1": "4H",
+   "tf2": "4H",
+   "h1": "112739:1kf9wvo",
+   "h2": "120063:ywe76l",
+   "img1": "MST/history/10YR/2026-12/10YR_2026-12-09_call_1.jpg",
+   "img2": "MST/history/10YR/2026-12/10YR_2026-12-09_call_2.jpg",
+   "stale": [],
+   "calledAt": "2026-12-09T04:43:16.218Z",
+   "calledTime": "06:43",
+   "call": "up",
+   "verdicts": {},
+   "trigger": null
+  }
+ },
  "logs": {
   "2026-12-04": {
    "symbol": "10YR",
@@ -21,5 +42,5 @@
    "loggedTime": "08:41"
   }
  },
- "updatedAt": "2026-12-04T06:41:57.861Z"
+ "updatedAt": "2026-12-09T04:43:28.873Z"
 }
