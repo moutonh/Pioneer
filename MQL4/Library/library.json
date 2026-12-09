@@ -48,15 +48,27 @@
     {
      "name": "TopDog_Preflight_v4.ex4",
      "size": 49148,
-     "ts": "2026-12-09T12:48:00.369Z"
+     "ts": "2026-12-09T12:48:04.305Z"
     },
     {
      "name": "TopDog_AutoBase.tpl",
      "size": 5140,
-     "ts": "2026-12-09T12:48:00.369Z"
+     "ts": "2026-12-09T12:48:04.305Z"
     }
    ],
    "history": [
+    {
+     "ver": "1.0",
+     "ts": "2026-12-09T12:48:04.305Z",
+     "note": "Files changed",
+     "files": [
+      "TOPDOG_-_COMBO_-_CherryTrigv7_7_SetupExport_DateRange_auto.ex4",
+      "TOPDOG_-_COMBO_-_CherryTrigv7_7_SetupExport_DateRange_auto.mq4",
+      "TopDog_Cherry_Picking__read_from_file_SETUP_MT_Stoc_MT_MOM_1perSETUPv4_AutoFile_Using_range_Preflight.mq4",
+      "TopDog_Preflight_v4.ex4",
+      "TopDog_AutoBase.tpl"
+     ]
+    },
     {
      "ver": "1.0",
      "ts": "2026-12-09T12:48:00.369Z",
