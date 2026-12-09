@@ -40,7 +40,24 @@
    "stale": [],
    "loggedAt": "2026-12-04T06:41:49.766Z",
    "loggedTime": "08:41"
+  },
+  "2026-12-09": {
+   "symbol": "10YR",
+   "symName": "10YR",
+   "structure": "Might go a bit up before down",
+   "watch": "",
+   "caption1": "",
+   "caption2": "",
+   "tf1": "4H",
+   "tf2": "4H",
+   "h1": "112739:1kf9wvo",
+   "h2": "120063:ywe76l",
+   "img1": "MST/history/10YR/2026-12/10YR_2026-12-09_log_1.jpg",
+   "img2": "MST/history/10YR/2026-12/10YR_2026-12-09_log_2.jpg",
+   "stale": [],
+   "loggedAt": "2026-12-09T04:43:17.689Z",
+   "loggedTime": "06:43"
   }
  },
- "updatedAt": "2026-12-09T04:43:28.873Z"
+ "updatedAt": "2026-12-09T04:43:36.860Z"
 }
