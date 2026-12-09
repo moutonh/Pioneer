@@ -29,9 +29,46 @@
      "name": "Readme - Run_Overnight_TopDog-v10.pdf",
      "size": 48376,
      "ts": "2026-12-09T12:40:42.607Z"
+    },
+    {
+     "name": "TOPDOG_-_COMBO_-_CherryTrigv7_7_SetupExport_DateRange_auto.ex4",
+     "size": 367792,
+     "ts": "2026-12-09T12:48:04.305Z"
+    },
+    {
+     "name": "TOPDOG_-_COMBO_-_CherryTrigv7_7_SetupExport_DateRange_auto.mq4",
+     "size": 72440,
+     "ts": "2026-12-09T12:48:04.305Z"
+    },
+    {
+     "name": "TopDog_Cherry_Picking__read_from_file_SETUP_MT_Stoc_MT_MOM_1perSETUPv4_AutoFile_Using_range_Preflight.mq4",
+     "size": 31035,
+     "ts": "2026-12-09T12:48:04.305Z"
+    },
+    {
+     "name": "TopDog_Preflight_v4.ex4",
+     "size": 49148,
+     "ts": "2026-12-09T12:48:00.369Z"
+    },
+    {
+     "name": "TopDog_AutoBase.tpl",
+     "size": 5140,
+     "ts": "2026-12-09T12:48:00.369Z"
     }
    ],
    "history": [
+    {
+     "ver": "1.0",
+     "ts": "2026-12-09T12:48:00.369Z",
+     "note": "Files changed",
+     "files": [
+      "TOPDOG_-_COMBO_-_CherryTrigv7_7_SetupExport_DateRange_auto.ex4",
+      "TOPDOG_-_COMBO_-_CherryTrigv7_7_SetupExport_DateRange_auto.mq4",
+      "TopDog_Cherry_Picking__read_from_file_SETUP_MT_Stoc_MT_MOM_1perSETUPv4_AutoFile_Using_range_Preflight.mq4",
+      "TopDog_Preflight_v4.ex4",
+      "TopDog_AutoBase.tpl"
+     ]
+    },
     {
      "ver": "1.0",
      "ts": "2026-12-09T12:40:42.607Z",
@@ -62,7 +99,7 @@
    ],
    "prog": "Added_from_bin_range_name",
    "notes": "",
-   "updated": "2026-12-09T12:40:42.607Z"
+   "updated": "2026-12-09T12:48:04.305Z"
   }
  ]
 }
