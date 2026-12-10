@@ -44,7 +44,7 @@
         "enabled": true,
         "source": "custom",
         "key": "",
-        "symbol": "AUDUSD",
+        "symbol": "UAS",
         "tf": "D",
         "bias": "auto"
       }
