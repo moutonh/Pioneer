@@ -44,7 +44,7 @@
         "enabled": true,
         "source": "custom",
         "key": "",
-        "symbol": "USDC",
+        "symbol": "USDCAD",
         "tf": "D",
         "bias": "auto"
       }
