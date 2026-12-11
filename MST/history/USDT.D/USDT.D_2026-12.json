@@ -76,7 +76,24 @@
    "stale": [],
    "loggedAt": "2026-12-10T08:37:16.723Z",
    "loggedTime": "10:37"
+  },
+  "2026-12-11": {
+   "symbol": "USDT.D",
+   "symName": "USDT.D",
+   "structure": "Strong momentum loss to the upside",
+   "watch": "",
+   "caption1": "",
+   "caption2": "",
+   "tf1": "D",
+   "tf2": "4H",
+   "h1": "106915:80upbn",
+   "h2": "86999:1spsh7o",
+   "img1": "MST/history/USDT.D/2026-12/USDT.D_2026-12-11_log_1.jpg",
+   "img2": "MST/history/USDT.D/2026-12/USDT.D_2026-12-11_log_2.jpg",
+   "stale": [],
+   "loggedAt": "2026-12-11T06:05:19.350Z",
+   "loggedTime": "08:05"
   }
  },
- "updatedAt": "2026-12-11T06:04:45.823Z"
+ "updatedAt": "2026-12-11T06:05:29.338Z"
 }
