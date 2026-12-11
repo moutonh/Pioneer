@@ -1,7 +1,30 @@
 {
  "symbol": "USDT.D",
  "month": "2026-12",
- "days": {},
+ "days": {
+  "2026-12-11": {
+   "symbol": "USDT.D",
+   "symName": "USDT.D",
+   "structure": "Strong momentum loss to the upside",
+   "watch": "",
+   "caption1": "",
+   "caption2": "",
+   "tf1": "D",
+   "tf2": "4H",
+   "h1": "106915:80upbn",
+   "h2": "108607:1bqin32",
+   "img1": "MST/history/USDT.D/2026-12/USDT.D_2026-12-11_call_1.jpg",
+   "img2": "MST/history/USDT.D/2026-12/USDT.D_2026-12-11_call_2.jpg",
+   "stale": [
+    2
+   ],
+   "calledAt": "2026-12-11T06:04:34.247Z",
+   "calledTime": "08:04",
+   "call": "up",
+   "verdicts": {},
+   "trigger": null
+  }
+ },
  "logs": {
   "2026-12-04": {
    "symbol": "USDT.D",
@@ -55,5 +78,5 @@
    "loggedTime": "10:37"
   }
  },
- "updatedAt": "2026-12-10T08:37:26.731Z"
+ "updatedAt": "2026-12-11T06:04:45.823Z"
 }
