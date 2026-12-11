@@ -53,7 +53,26 @@
    "stale": [],
    "loggedAt": "2026-12-10T08:37:19.962Z",
    "loggedTime": "10:37"
+  },
+  "2026-12-11": {
+   "symbol": "SPX",
+   "symName": "SPX",
+   "structure": "Pullback should be deep enough",
+   "watch": "",
+   "caption1": "",
+   "caption2": "",
+   "tf1": "D",
+   "tf2": "4H",
+   "h1": "87891:tjobz6",
+   "h2": "103071:7w6tf3",
+   "img1": "MST/history/SPX/2026-12/SPX_2026-12-11_log_1.jpg",
+   "img2": "MST/history/SPX/2026-12/SPX_2026-12-11_log_2.jpg",
+   "stale": [
+    2
+   ],
+   "loggedAt": "2026-12-11T06:05:24.694Z",
+   "loggedTime": "08:05"
   }
  },
- "updatedAt": "2026-12-10T08:37:34.864Z"
+ "updatedAt": "2026-12-11T06:05:37.231Z"
 }
