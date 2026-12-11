@@ -53,7 +53,24 @@
    "stale": [],
    "loggedAt": "2026-12-10T08:32:47.811Z",
    "loggedTime": "10:32"
+  },
+  "2026-12-11": {
+   "symbol": "DXY",
+   "symName": "DXY",
+   "structure": "UP Bias\n - On Resistance\n - Daily stoc @ bottom\n - H4 mom wave 9",
+   "watch": "",
+   "caption1": "",
+   "caption2": "4H - Detail chart",
+   "tf1": "D",
+   "tf2": "4H",
+   "h1": "106279:ukrfj2",
+   "h2": "125235:4gp0ag",
+   "img1": "MST/history/DXY/2026-12/DXY_2026-12-11_log_1.jpg",
+   "img2": "MST/history/DXY/2026-12/DXY_2026-12-11_log_2.jpg",
+   "stale": [],
+   "loggedAt": "2026-12-11T06:05:27.438Z",
+   "loggedTime": "08:05"
   }
  },
- "updatedAt": "2026-12-10T08:32:59.056Z"
+ "updatedAt": "2026-12-11T06:05:45.132Z"
 }
