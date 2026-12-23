@@ -2395,6 +2395,17 @@
     }
    ],
    "runs": []
+  },
+  {
+   "id": "TOPDOG_MT_Cherry_Pick_Strategy_Sys4_MM",
+   "name": "TOPDOG MT Cherry Pick Strategy + Sys4 MM",
+   "type": "EA",
+   "stage": "QVC",
+   "parent": "",
+   "project": "TopDog_-_Cherry_Picking",
+   "desc": "This is a result of testing in multiple pairs. Using system 4 MM strategy.. Testing here will focus on logging and spread determination",
+   "files": [],
+   "runs": []
   }
  ],
  "data": [
