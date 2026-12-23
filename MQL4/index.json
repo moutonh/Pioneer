@@ -2464,6 +2464,12 @@
      "kind": "include",
      "size": 5690,
      "ts": "2026-12-23T09:55:34.059Z"
+    },
+    {
+     "name": "SMAAngleV3.mq4",
+     "kind": "indicator",
+     "size": 6115,
+     "ts": "2026-12-23T09:56:04.052Z"
     }
    ],
    "runs": []
