@@ -2470,6 +2470,14 @@
      "kind": "indicator",
      "size": 6115,
      "ts": "2026-12-23T09:56:04.052Z"
+    },
+    {
+     "name": "Spec Doc - System 4 - 3stage CSV Trade logger EA.pdf",
+     "kind": "doc",
+     "size": 110408,
+     "ts": "2026-12-23T09:56:51.385Z",
+     "for": "",
+     "note": ""
     }
    ],
    "runs": []
