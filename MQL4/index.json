@@ -2434,6 +2434,30 @@
      "kind": "include",
      "size": 49605,
      "ts": "2026-12-23T09:53:16.739Z"
+    },
+    {
+     "name": "EA_Debug_LogV2.mqh",
+     "kind": "include",
+     "size": 27888,
+     "ts": "2026-12-23T09:55:07.950Z"
+    },
+    {
+     "name": "FG_Global_VariablesV4.mqh",
+     "kind": "include",
+     "size": 7002,
+     "ts": "2026-12-23T09:55:09.268Z"
+    },
+    {
+     "name": "FG_Global_VariablesV5.mqh",
+     "kind": "include",
+     "size": 8081,
+     "ts": "2026-12-23T09:55:10.688Z"
+    },
+    {
+     "name": "FG_Global_VariablesV6.mqh",
+     "kind": "include",
+     "size": 8140,
+     "ts": "2026-12-23T09:55:12.435Z"
     }
    ],
    "runs": []
