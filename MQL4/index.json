@@ -2458,6 +2458,12 @@
      "kind": "include",
      "size": 8140,
      "ts": "2026-12-23T09:55:12.435Z"
+    },
+    {
+     "name": "FG_Global_Variables.mqh",
+     "kind": "include",
+     "size": 5690,
+     "ts": "2026-12-23T09:55:34.059Z"
     }
    ],
    "runs": []
