@@ -103,7 +103,7 @@
    ],
    "pinned": true,
    "name": "Batch Processor for Topdog EA -cherry pinging indicator",
-   "desc": "",
+   "desc": "1) Run Cherry picking extraction to bin files\n2) Run the Terminal and tester\n3)Generate the report to be uploaded in this HTML file",
    "cat": "other",
    "ver": "1.0",
    "tags": [
@@ -111,7 +111,7 @@
    ],
    "prog": "Added_from_bin_range_name",
    "notes": "",
-   "updated": "2026-12-09T12:48:04.305Z"
+   "updated": "2026-12-23T10:15:04.456Z"
   }
  ]
 }
