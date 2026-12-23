@@ -112,6 +112,75 @@
    "prog": "Added_from_bin_range_name",
    "notes": "",
    "updated": "2026-12-23T10:15:04.456Z"
+  },
+  {
+   "id": "LBmxzzfa9h4z",
+   "created": "2026-12-23T10:20:43.061Z",
+   "files": [
+    {
+     "name": "Comparison GBPUSD EURGBP USDJPY USDCAD AUDJPY indiv chrts.pdf",
+     "size": 1724022,
+     "ts": "2026-12-23T10:20:43.061Z"
+    },
+    {
+     "name": "M30 Comparison GBPUSD EURGBP USDJPY USDCAD.pdf",
+     "size": 1113999,
+     "ts": "2026-12-23T10:20:43.061Z"
+    },
+    {
+     "name": "MMSystem 9.3.3 Benchmark_Adden._+EA stats.pdf",
+     "size": 728989,
+     "ts": "2026-12-23T10:20:43.061Z"
+    },
+    {
+     "name": "MMSystem9.3.3 Specification.pdf",
+     "size": 478303,
+     "ts": "2026-12-23T10:20:43.061Z"
+    },
+    {
+     "name": "MMSystem9.4 Specification.pdf",
+     "size": 771547,
+     "ts": "2026-12-23T10:20:43.061Z"
+    },
+    {
+     "name": "Spec Doc - System 4 - 3stage CSV Trade logger EA.pdf",
+     "size": 110408,
+     "ts": "2026-12-23T10:20:43.061Z"
+    },
+    {
+     "name": "Where to Go From Here-Pair Scaling  M30 Optimization Guide.pdf",
+     "size": 93294,
+     "ts": "2026-12-23T10:20:43.061Z"
+    }
+   ],
+   "history": [
+    {
+     "ver": "1.0",
+     "ts": "2026-12-23T10:20:43.061Z",
+     "note": "First upload",
+     "files": [
+      "Comparison GBPUSD EURGBP USDJPY USDCAD AUDJPY indiv chrts.pdf",
+      "M30 Comparison GBPUSD EURGBP USDJPY USDCAD.pdf",
+      "MMSystem 9.3.3 Benchmark_Adden._+EA stats.pdf",
+      "MMSystem9.3.3 Specification.pdf",
+      "MMSystem9.4 Specification.pdf",
+      "Spec Doc - System 4 - 3stage CSV Trade logger EA.pdf",
+      "Where to Go From Here-Pair Scaling  M30 Optimization Guide.pdf"
+     ]
+    }
+   ],
+   "pinned": false,
+   "name": "Topdog Cherry Picking MT, MM System analysis over multiple pairs staring with 30M",
+   "desc": "",
+   "cat": "doc",
+   "ver": "1.0",
+   "tags": [
+    "MM",
+    "Analysis"
+   ],
+   "prog": "TOPDOG_MT_Cherry_Pick_Strategy_Sys4_MM",
+   "notes": "",
+   "updated": "2026-12-23T10:20:43.061Z"
   }
  ]
 }
