@@ -2410,6 +2410,30 @@
      "kind": "main",
      "size": 21284,
      "ts": "2026-12-23T09:50:33.167Z"
+    },
+    {
+     "name": "FG_Global_VariablesV7.mqh",
+     "kind": "include",
+     "size": 8416,
+     "ts": "2026-12-23T09:53:10.703Z"
+    },
+    {
+     "name": "FG_IndicatorsV9_1.mqh",
+     "kind": "include",
+     "size": 302548,
+     "ts": "2026-12-23T09:53:13.574Z"
+    },
+    {
+     "name": "FG_K_D_MomV4.mqh",
+     "kind": "include",
+     "size": 3631,
+     "ts": "2026-12-23T09:53:15.143Z"
+    },
+    {
+     "name": "FG_TriggersV7.mqh",
+     "kind": "include",
+     "size": 49605,
+     "ts": "2026-12-23T09:53:16.739Z"
     }
    ],
    "runs": []
