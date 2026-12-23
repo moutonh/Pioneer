@@ -101,7 +101,7 @@
      ]
     }
    ],
-   "pinned": false,
+   "pinned": true,
    "name": "Batch Processor for Topdog EA -cherry pinging indicator",
    "desc": "",
    "cat": "other",
